@@ -20,30 +20,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - name: Checkout 🛎️
-      uses: actions/checkout@v3
-    - name: Setup Ruby
-      uses: ruby/setup-ruby@v1
-      with:
-        ruby-version: '3.2.2'
-        bundler-cache: true
-    - name: Update _config.yml ⚙️
-      uses: fjogeleit/yaml-update-action@v0.13.1
-      with:
-        commitChange: false
-        valueFile: '_config.yml'
-        propertyPath: 'giscus.repo'
-        value: ${{ github.repository }}
+      uses: actions/checkout@v4
     - name: Install and Build 🔧
+      # Build inside the same al-folio image used for local preview, pinned by
+      # digest so runner or gem updates cannot break the build.
       run: |
-        pip3 install --upgrade jupyter
-        npm install -g mermaid.cli
-        npm install -g purgecss
-        export JEKYLL_ENV=production
-        bundle exec jekyll build --lsi
-        purgecss -c purgecss.config.js
+        docker run --rm -e JEKYLL_ENV=production -v "$PWD":/srv/jekyll \
+          amirpourmand/al-folio@sha256:c56fbc02bb86acf6b9ac4ad289ce9109dc64344fd3c4accea6b95c2c57cdf98d \
+          bash -c "cd /srv/jekyll && rm -f Gemfile.lock && bundle exec jekyll build"
+        sudo chown -R "$(id -u):$(id -g)" .
+        touch _site/.nojekyll
     - name: Deploy 🚀
       if: github.event_name != 'pull_request'
       uses: JamesIves/github-pages-deploy-action@v4
       with:
         folder: _site
-
