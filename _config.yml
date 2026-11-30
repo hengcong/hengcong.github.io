@@ -397,9 +397,8 @@ medium_zoom:
 # Get external JSON data
 # -----------------------------------------------------------------------------
 
-jekyll_get_json:
-  - data: resume
-    json: assets/json/resume.json # it can also be an url
+# Disabled: the CV page uses _data/cv.yml instead of a JSON resume.
+jekyll_get_json: []
 jsonresume:
   - basics
   - work
