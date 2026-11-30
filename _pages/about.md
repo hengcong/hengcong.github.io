@@ -2,15 +2,15 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Moto. Etc.
+subtitle: Ph.D. student in Systems Engineering, <a href='https://www.asu.edu/'>Arizona State University</a>
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   address: >
-    <p>Room 293, Simulator Building</p>
-    <p>7442 E Tillman Ave</p>
+    <p>ISTB 12, Room 250</p>
+    <p>Arizona State University</p>
     <p>Mesa, AZ 85212</p>
 
 news: true  # includes a list of news items
@@ -18,6 +18,6 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 ---
 
-Hengcong Guo received his M.S. degree in Communication and Transportation Engineering in 2021, and his B.S. degree in Automation in 2016, both from the South China University of Technology. He is currently pursuing his Ph.D. degree in Systems Engineering at Arizona State University.
+I am a Ph.D. student in Systems Engineering at Arizona State University, advised by Dr. Junfeng Zhao. Before joining ASU in 2023, I received my M.Sc. in Transportation Engineering (2021) and my B.Eng. in Automation (2016) from the South China University of Technology.
 
-His research interests include Automated Vehicle Motion Planning, Deep-Reinforcement-Learning based Driving Behavior Modeling, and Operational Safety Testing for Automated Vehicles
+My research focuses on reinforcement learning for automated driving, driving behavior and decision-making, and automated driving simulation with scenario-based safety evaluation and validation. Recently I have been working on reinforcement learning from human feedback for stable driving policies, real-time Dynamic Driving Task assessment aligned with SAE J3237, and CARLA–Autoware simulation and digital-twin workflows on a drive-by-wire research vehicle.

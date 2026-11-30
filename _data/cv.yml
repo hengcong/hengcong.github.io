@@ -1,113 +1,114 @@
-- title: General Information
-  type: map
+- title: Research Interests
+  type: list
   contents:
-    - name: Full Name
-      value: Hengcong Guo
-    - name: Date of Birth
-      value: 18th August 1993
-    - name: Languages
-      value: Chinese, English, Cantonese
+    - Reinforcement learning for automated driving
+    - Driving behavior and decision-making
+    - Automated driving simulation
+    - Scenario-based safety evaluation and validation
 
 - title: Education
   type: time_table
   contents:
-    - title: PhD 
-      institution: Arizona State University, Phoenix, United States
-      Major: System Engineering
-      year: 2023-
+    - title: Ph.D. in Systems Engineering
+      institution: Arizona State University, Mesa, Arizona, USA
+      year: 2023 - Present
       description:
-        - Description 1.
-        - Description 2.
-        # - title: Description 3.
-        #   contents:
-        #     - Sub-description 1.
-        #     - Sub-description 2.
-    - title: Research Assistant
-      institution: University of North Carolina at Charlotte, Charlotte, United States
-      Major: Infrastructure and Environmental Systems
-      year: 2021-2022
-      description:
-        - Description 1.
-        - Description 2.
-    - title: Master
+        - "Advisor: Dr. Junfeng Zhao"
+        - "GPA: 4.0/4.0"
+    - title: M.Sc. in Transportation Engineering
       institution: South China University of Technology, Guangzhou, China
-      Major: Intelligent Transportation System
-      year: 2018-2021
+      year: 2018 - 2021
       description:
-        - Lane-changing behavior
-        - Description 2.
-    - title: Bachelar
+        - "Advisor: Dr. Ling Huang"
+        - Top 5%
+    - title: B.Eng. in Automation
       institution: South China University of Technology, Guangzhou, China
-      Major: Automation
-      year: 2012-2016
-      description:
-        - Lane-changing behavior
-        - Description 2.
+      year: 2012 - 2016
 
-- title: Experience
+- title: Research and Project Experience
   type: time_table
   contents:
-    - title: Professor of Theoretical Physics
-      institution: Institute for Advanced Study, Princeton University
-      year: 1933 - 1955
+    - title: Automated Vehicle Safety Evaluation and Test & Evaluation Process
+      institution: Arizona State University
+      year: 2023 - Present
       description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Visiting Professor
-      institution: California Institute of Technology, Pasadena, California, US
-      year: 1933
+        - Developed a ROS 2 interface between Autoware and the DataSpeed drive-by-wire system, translating Autoware Ackermann commands into vehicle actuation commands and returning vehicle-state feedback for closed-loop longitudinal and lateral control.
+        - Built and evaluated CARLA–Autoware simulation and augmented-reality digital-twin workflows for automated vehicle testing and validation.
+        - Developed a real-time Dynamic Driving Task assessment framework for Autoware-based simulation aligned with SAE J3237, computing safety-related metrics and a driving-assessment score frame by frame for runtime monitoring.
+        - Contributed to an automated-vehicle safety-case framework organized around Safety Management System, Design Methods, and Scenario-Based Testing for verification and validation.
+    - title: Human-in-the-Loop Reinforcement Learning for Automated Driving
+      institution: Arizona State University
+      year: 2024 - 2025
       description:
-        - Description 1.
-        - Description 2.
-
-    - title: Director
-      institution: Kaiser Wilhelm Institute for Physics, Berlin, Germany.
-      year: 1917-1933
-
-    - title: Professor of Theoretical Physics
-      institution: Karl-Ferdinand University, Prague, Czechoslovakia
-      year: 1911 - 1917
+        - Developed reinforcement-learning-from-human-feedback methods for automated driving policy optimization in CARLA, using human interventions and preference signals to improve policy learning and stability.
+        - Introduced an auxiliary expert network and similarity-based policy constraint to stabilize exploration while retaining learning flexibility.
+        - Developed a fast–slow update architecture combining temporal-difference learning, proxy-value learning from human feedback, and similarity regularization; experiments demonstrated reduced takeover rates, faster convergence, and improved driving stability.
+    - title: Data-Driven Lane-Changing Behavior Modeling
+      institution: South China University of Technology
+      year: 2018 - 2021
       description:
+        - Investigated behavioral and interaction factors affecting lane-changing behavior using empirical vehicle-trajectory data and social-force-based modeling concepts.
+        - Developed and calibrated neural-network-based lane-changing and integrated driving models using FNN, LSTM, and GRU architectures.
+        - Performed model validation and transferability studies and contributed to deep-learning-based lane-changing trajectory prediction methods for mixed human-driven and automated traffic.
+    - title: Elderly Fall Detection System
+      institution: South China University of Technology
+      year: 2015 - 2016
+      description:
+        - Developed a portable fall-detection prototype using a microcontroller and accelerometer, including an algorithm for human-posture and fall-state recognition.
+        - Designed the embedded hardware and alert workflow to notify a guardian when a fall was detected.
 
-    - title: Associate Professor of Theoretical Physics
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1909 - 1911
-
-- title: Open Source Projects
-  type: time_table
-  contents:
-    - title: <a href="https://github.com/alshedivat/al-folio">al-folio</a>
-      year: 2015-now
-      description: A beautiful, simple, clean, and responsive Jekyll theme for academics.
-
-- title: Honors and Awards
-  type: time_table
-  contents:
-    - year: 1921
-      items: 
-        - Nobel Prize in Physics 
-        - Matteucci Medal
-    - year: 2029
-      items: 
-        - Max Planck Medal
-
-- title: Academic Interests
-  type: nested_list
-  contents:
-    - title: Topic 1.
-      items: 
-        - Description 1.
-        - Description 2.
-    - title: Topic 2.
-      items:
-        - Description 1.
-        - Description 2.
-
-- title: Other Interests
+- title: Patents
   type: list
   contents:
-    - <u>Hobbies:</u> Hobby 1, Hobby 2, etc.
+    - L. Huang and <b>H. Guo</b>, "Method for Quickly Determining Mixed Traffic Conflict Situation." China Patent ZL201810677570.2 and U.S. Patent 12,067,864; U.S. patent granted Aug. 20, 2024.
+    - L. Huang, <b>H. Guo</b>, and F. You, "An Automatic Method for Identifying Hidden Dangerous Black Spots in Urban Intersections." China Patent CN108986542B, granted 2021.
+    - L. Huang, Z. Huang, Z. Wu, <b>H. Guo</b>, F. You, and R. Zhang, "A Lane-Changing Trajectory Prediction Method for Intelligent Vehicles in a Human–Machine Hybrid Driving Environment." China Patent CN110555476B, granted Sept. 26, 2023.
+
+- title: Teaching Experience
+  type: time_table
+  contents:
+    - title: Teaching Assistant, Transit System (undergraduate)
+      institution: South China University of Technology
+      year: 2019
+    - title: Teaching Assistant, Traffic Engineering (undergraduate)
+      institution: South China University of Technology
+      year: 2018 - 2019
+
+- title: Honors, Awards, and Scholarships
+  type: time_table
+  contents:
+    - year: 2026
+      items:
+        - MECC 2026 DSCD & AACC Student Travel Award, ASME Dynamic Systems and Control Division and American Automatic Control Council
+    - year: 2025
+      items:
+        - ACC Student Travel Grant, American Control Conference
+    - year: 2023
+      items:
+        - FRONTRUNNER 5000 Top Articles in Outstanding S&T Journals of China 2023, Institute of Scientific and Technical Information of China
+    - year: 2022
+      items:
+        - First-Class Excellent Paper, China Journal of Highway and Transport
+        - Don Blackburn Memorial Scholarship, North Carolina Section, Institute of Transportation Engineers (ITE)
+    - year: 2021
+      items:
+        - Third-Class Yang Dongyuan Transportation Science Education Fund Outstanding Paper Award
+    - year: 2020
+      items:
+        - National Scholarship for Postgraduates, Ministry of Education of the People's Republic of China
+        - Scholarship for Postgraduates, South China University of Technology
+    - year: 2019
+      items:
+        - National Scholarship for Postgraduates, Ministry of Education of the People's Republic of China
+        - Third-Class Scholarship for Postgraduates, South China University of Technology
+    - year: 2018
+      items:
+        - Third-Class Entrance Scholarship for Postgraduates, South China University of Technology
+
+- title: Technical Skills
+  type: list
+  contents:
+    - <b>Programming:</b> Python; C/C++
+    - <b>Autonomous Systems and Simulation:</b> ROS 2; Autoware; CARLA; DataSpeed drive-by-wire; automated vehicle testing; digital-twin simulation
+    - <b>Machine Learning and Modeling:</b> reinforcement learning; reinforcement learning from human feedback; FNN; LSTM; GRU; data-driven driving-behavior modeling
+    - <b>Productivity and Scientific Tools:</b> LaTeX; Origin; Microsoft Office
