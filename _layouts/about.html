@@ -39,6 +39,9 @@ layout: default
 
           <div class="clearfix">
             {{ content }}
+            {%- if page.social %}
+            {% include profile_links.html %}
+            {%- endif %}
           </div>
 
           <!-- News -->
@@ -55,7 +58,12 @@ layout: default
 
           <!-- Selected papers -->
           {% if page.selected_papers -%}
-            <h2><a href="{{ '/publications/' | relative_url }}" style="color: inherit;">selected publications</a></h2>
+            <div class="section-heading">
+              <h2><a href="{{ '/publications/' | relative_url }}" style="color: inherit;">selected publications</a></h2>
+              {%- if site.scholar_userid %}
+              <a class="section-heading-link" href="https://scholar.google.com/citations?user={{ site.scholar_userid }}" target="_blank" rel="noopener noreferrer">View on Google Scholar <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+              {%- endif %}
+            </div>
             {%- include selected_papers.html %}
           {%- endif %}
 

@@ -1,0 +1,15 @@
+<!-- Compact labeled profile links under the bio. Addresses match _includes/social.html. -->
+<nav class="profile-links" aria-label="Profile links">
+  {%- if site.linkedin_username %}
+  <a href="https://www.linkedin.com/in/{{ site.linkedin_username }}" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
+  {%- endif %}
+  {%- if site.github_username %}
+  <a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+  {%- endif %}
+  {%- if site.scholar_userid %}
+  <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}" target="_blank" rel="noopener noreferrer"><i class="ai ai-google-scholar" aria-hidden="true"></i> Google Scholar</a>
+  {%- endif %}
+  {%- if site.email %}
+  <a href="mailto:{{ site.email | encode_email }}"><i class="fas fa-envelope" aria-hidden="true"></i> Email</a>
+  {%- endif %}
+</nav>
